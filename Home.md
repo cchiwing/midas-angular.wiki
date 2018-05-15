@@ -1,3 +1,3 @@
 wiki home
 
-* [Data](data.md)
+* [Data](Data.md)
